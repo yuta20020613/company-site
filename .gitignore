@@ -7,6 +7,9 @@
 # 古谷建設のサイト
 !/furuya-kensetsu/
 
+# ヒノタマセールスの練習サイト
+!/hinotama-sales/
+
 # プレビュー用の設定（この2つだけ）
 !/.claude/
 /.claude/*

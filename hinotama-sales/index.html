@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>株式会社ヒノタマセールス｜営業代行・採用情報(架空の会社)</title>
+<style>
+:root{--red:#d7261e;--orange:#ff7a00;--yellow:#ffd400;--ink:#1b1412;--paper:#fff;--cream:#fff6ea;--head:68px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head)}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;color:var(--ink);background:var(--paper);line-height:1.8}
+h1,h2,h3{word-break:auto-phrase;line-height:1.35;font-weight:900}
+a{color:inherit;text-decoration:none}
+.practice{background:#fff;border-bottom:4px solid var(--red);text-align:center;padding:8px 16px;font-size:.88rem;font-weight:700;word-break:auto-phrase}
+.practice strong{color:var(--red)}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+header{position:sticky;top:0;z-index:10;background:var(--ink);color:#fff;height:var(--head)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:100%}
+.logo{font-weight:900;font-size:1.15rem}
+.logo span{color:var(--orange)}
+nav ul{display:flex;gap:22px;list-style:none;align-items:center;font-weight:700;font-size:.92rem}
+nav a:hover{color:var(--yellow)}
+nav .cta{background:var(--red);padding:8px 18px;border-radius:4px}
+nav .cta:hover{background:var(--orange);color:#fff}
+#menu-btn{display:none;background:none;border:2px solid #fff;color:#fff;border-radius:4px;padding:6px 12px;font-weight:700;font-family:inherit;cursor:pointer}
+.news{background:var(--yellow);font-size:.9rem;padding:10px 0}
+.news ul{list-style:none}
+.news time{font-weight:900;margin-right:12px}
+.hero{background:linear-gradient(120deg,var(--red) 0%,var(--red) 55%,var(--orange) 100%);color:#fff;padding:90px 0 100px;clip-path:polygon(0 0,100% 0,100% 92%,0 100%)}
+.hero p.lead{font-weight:700;margin-bottom:12px;color:var(--yellow)}
+.hero h1{font-size:clamp(2.4rem,7.5vw,5.2rem);font-style:italic;text-shadow:4px 4px 0 rgba(0,0,0,.25)}
+.hero h1 span{display:inline-block}
+.hero .sub{margin:22px 0 32px;max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;font-weight:900;padding:14px 30px;border-radius:4px;border:3px solid #fff;font-size:1rem;font-family:inherit;cursor:pointer}
+.btn.fill{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+.btn:hover{transform:translateY(-2px)}
+section{padding:76px 0}
+section.alt{background:var(--cream)}
+section.dark{background:var(--ink);color:#fff}
+.ttl{margin-bottom:40px}
+.ttl small{display:block;color:var(--red);font-weight:900;letter-spacing:.12em}
+.dark .ttl small{color:var(--orange)}
+.ttl h2{font-size:clamp(1.7rem,4vw,2.5rem)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;color:var(--ink);border-top:8px solid var(--red);padding:26px 22px;box-shadow:0 6px 20px rgba(0,0,0,.08)}
+.card h3{font-size:1.2rem;margin-bottom:10px}
+.card .num{font-size:2rem;font-weight:900;font-style:italic;color:var(--orange)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}
+.stats div{border:3px solid var(--orange);padding:24px 8px}
+.stats b{display:block;font-size:2.6rem;font-weight:900;color:var(--yellow);line-height:1.2}
+.stats b i{font-size:1rem;font-style:normal;margin-left:4px}
+.note{font-size:.8rem;opacity:.75;margin-top:16px}
+blockquote{border-left:8px solid var(--orange);padding-left:20px;margin-bottom:34px}
+blockquote p{margin-top:10px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-weight:700;text-align:right}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{border-bottom:1px solid #e5d8c8;padding:14px 16px;text-align:left;vertical-align:top}
+th{width:11em;background:#fbe9d6;white-space:nowrap}
+h3.sec{font-size:1.35rem;margin:52px 0 20px;padding-left:14px;border-left:8px solid var(--red)}
+ul.benefits{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+ul.benefits li{background:#fff;border:2px solid var(--orange);padding:14px;font-weight:700;text-align:center}
+ol.flow{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s}
+ol.flow li{counter-increment:s;background:var(--red);color:#fff;padding:18px;font-weight:700}
+ol.flow li::before{content:"STEP " counter(s);display:block;color:var(--yellow);font-style:italic;font-weight:900}
+form{display:grid;gap:16px;max-width:640px}
+label{display:grid;gap:4px;font-weight:700}
+input,select,textarea{font:inherit;padding:12px;border:2px solid #d9cbbb;border-radius:4px;width:100%;background:#fff;color:var(--ink)}
+form .btn{background:var(--red);border-color:var(--red);color:#fff;justify-self:start}
+#form-msg{font-weight:700;color:var(--red)}
+footer{background:var(--ink);color:#fff;padding:36px 0;font-size:.85rem}
+footer .fiction{margin-top:12px;color:var(--yellow)}
+@media (max-width:820px){
+  :root{--head:60px}
+  #menu-btn{display:block}
+  nav{display:none;position:absolute;top:var(--head);left:0;right:0;background:var(--ink);padding:10px 20px 22px}
+  nav.open{display:block}
+  nav ul{flex-direction:column;align-items:stretch;gap:14px}
+  .grid,ul.benefits{grid-template-columns:1fr}
+  .stats,ol.flow{grid-template-columns:repeat(2,1fr)}
+  th,td{display:block;width:100%}
+  th{padding-block:8px}
+  .hero{padding:60px 0 80px}
+  section{padding:56px 0}
+}
+</style>
+</head>
+<body>
+<p class="practice">これは練習用に作った<strong>架空の会社</strong>のサイトです。実際の営業や求人募集は行っていません。</p>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><span>●</span> ヒノタマセールス</a>
+    <button id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">メニュー</button>
+    <nav id="nav">
+      <ul>
+        <li><a href="#service">事業案内</a></li>
+        <li><a href="#results">実績</a></li>
+        <li><a href="#company">会社概要</a></li>
+        <li><a href="#recruit">採用情報</a></li>
+        <li><a class="cta" href="#contact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="news">
+  <div class="wrap">
+    <ul>
+      <li><time datetime="2026-11-16">2026.11.16</time>2028年卒向けの会社説明会の受付を始めました。</li>
+      <li><time datetime="2026-10-01">2026.10.01</time>インサイドセールス支援の専任チームを新設しました。</li>
+    </ul>
+  </div>
+</div>
+
+<main>
+<div class="hero" id="top">
+  <div class="wrap">
+    <p class="lead">営業代行の株式会社ヒノタマセールス</p>
+    <h1><span>売る力で、</span><br><span>会社を熱くする。</span></h1>
+    <p class="sub">アポ獲得から商談、受注後のフォローまで。御社の営業チームの一員として、最後まで走り切ります。</p>
+    <div class="btns">
+      <a class="btn fill" href="#contact">営業の相談をする</a>
+      <a class="btn" href="#recruit">採用情報を見る</a>
+    </div>
+  </div>
+</div>
+
+<section id="service">
+  <div class="wrap">
+    <div class="ttl"><small>SERVICE</small><h2>事業案内</h2></div>
+    <div class="grid">
+      <article class="card"><p class="num">01</p><h3>テレアポ・インサイドセールス代行</h3><p>見込み客のリスト作りから電話・メールでの接点づくりまで担当し、商談の機会を増やします。</p></article>
+      <article class="card"><p class="num">02</p><h3>訪問・オンライン商談代行</h3><p>商材を学び込んだ担当者が提案と受注まで対応します。断られた理由も記録してお返しします。</p></article>
+      <article class="card"><p class="num">03</p><h3>営業の仕組みづくり支援</h3><p>トーク台本、顧客管理、研修を整え、代行が終わった後も社内で売れる状態を目指します。</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="results" class="dark">
+  <div class="wrap">
+    <div class="ttl"><small>RESULTS</small><h2>数字で見る実績</h2></div>
+    <div class="stats">
+      <div><b>180<i>社</i></b>累計支援社数</div>
+      <div><b>4.2<i>万件</i></b>年間架電数</div>
+      <div><b>1,600<i>件</i></b>年間商談数</div>
+      <div><b>87<i>%</i></b>契約継続率</div>
+    </div>
+    <p class="note">※掲載している数値はすべて架空のものです。</p>
+  </div>
+</section>
+
+<section id="company" class="alt">
+  <div class="wrap">
+    <div class="ttl"><small>COMPANY</small><h2>会社概要</h2></div>
+    <blockquote>
+      <h3>断られてからが、営業の始まりだ。</h3>
+      <p>いい商品があっても、届ける人がいなければ売れません。私たちは「届ける」ことに本気の集団です。気合いだけに頼らず、記録し、振り返り、昨日より一歩うまくなる。その積み重ねで、お客様の事業を前に進めます。</p>
+      <cite>代表取締役　火野 駆(架空の人物)</cite>
+    </blockquote>
+    <table>
+      <tr><th scope="row">会社名</th><td>株式会社ヒノタマセールス</td></tr>
+      <tr><th scope="row">設立</th><td>2018年4月</td></tr>
+      <tr><th scope="row">従業員数</th><td>32名</td></tr>
+      <tr><th scope="row">所在地</th><td>東京都架空区火の玉町0-0-0 架空ビル3階</td></tr>
+      <tr><th scope="row">事業内容</th><td>営業代行、インサイドセールス支援、営業研修</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="recruit">
+  <div class="wrap">
+    <div class="ttl"><small>RECRUIT</small><h2>本気で成長したい仲間を募集</h2></div>
+
+    <h3 class="sec">社員の声</h3>
+    <div class="grid">
+      <article class="card"><h3>「話すのが苦手でも伸びた」</h3><p>入社2年目・インサイドセールス。毎朝の練習と通話の振り返りで、少しずつ自信がつきました。</p></article>
+      <article class="card"><h3>「数字が自分の成長記録」</h3><p>入社4年目・商談担当。目標と評価の基準がはっきりしているので、次に何をするか迷いません。</p></article>
+      <article class="card"><h3>「チームで勝つのが楽しい」</h3><p>入社6年目・チームリーダー。受注は個人戦ではありません。成功したやり方は全員で共有します。</p></article>
+    </div>
+
+    <h3 class="sec">募集要項</h3>
+    <table>
+      <tr><th scope="row">職種</th><td>法人営業(インサイドセールス・商談担当)</td></tr>
+      <tr><th scope="row">雇用形態</th><td>正社員(試用期間3か月、条件は同じ)</td></tr>
+      <tr><th scope="row">給与</th><td>月給25万円以上(固定残業代20時間分・3万4千円を含む。超過分は追加支給)＋インセンティブ</td></tr>
+      <tr><th scope="row">勤務時間</th><td>9:00〜18:00(休憩1時間)</td></tr>
+      <tr><th scope="row">休日</th><td>完全週休2日制(土日)、祝日、年末年始。年間休日122日</td></tr>
+      <tr><th scope="row">勤務地</th><td>本社(上記所在地)。転勤なし</td></tr>
+      <tr><th scope="row">応募資格</th><td>学歴・経験不問</td></tr>
+    </table>
+
+    <h3 class="sec">福利厚生</h3>
+    <ul class="benefits">
+      <li>社会保険完備</li><li>交通費支給</li><li>資格取得支援</li>
+      <li>書籍購入補助</li><li>四半期表彰</li><li>育児・介護休業制度</li>
+    </ul>
+
+    <h3 class="sec">選考の流れ</h3>
+    <ol class="flow">
+      <li>エントリー</li><li>会社説明会・一次面接</li><li>現場体験・最終面接</li><li>内定</li>
+    </ol>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap">
+    <div class="ttl"><small>CONTACT</small><h2>お問い合わせ</h2></div>
+    <form id="form">
+      <label>ご用件<select name="type"><option>営業代行の相談</option><option>採用への応募・質問</option><option>その他</option></select></label>
+      <label>お名前<input name="name" required autocomplete="off"></label>
+      <label>メールアドレス<input name="email" type="email" required autocomplete="off"></label>
+      <label>内容<textarea name="message" rows="5" required></textarea></label>
+      <button class="btn" type="submit">送信する</button>
+      <p id="form-msg" role="status"></p>
+    </form>
+    <p class="note">お電話：00-0000-0000(架空の番号です)</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 株式会社ヒノタマセールス</p>
+    <p class="fiction">このサイトは学習用に作成した架空の会社のものです。会社・人物・実績・募集内容は実在せず、同じ名前の会社があっても関係ありません。</p>
+  </div>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+const menuBtn = document.getElementById('menu-btn');
+function setMenu(open){
+  nav.classList.toggle('open', open);
+  menuBtn.setAttribute('aria-expanded', open);
+  menuBtn.textContent = open ? '閉じる' : 'メニュー';
+}
+menuBtn.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+
+document.addEventListener('click', e => {
+  const link = e.target.closest('a[href^="#"]');
+  const target = link && document.querySelector(link.getAttribute('href'));
+  if (!target) return;
+  e.preventDefault();
+  setMenu(false);
+  target.scrollIntoView();
+});
+
+document.getElementById('form').addEventListener('submit', e => {
+  e.preventDefault();
+  document.getElementById('form-msg').textContent = 'これは架空のサイトのため、入力内容は送信されていません。';
+});
+</script>
+</body>
+</html>

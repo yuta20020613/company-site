@@ -12,6 +12,12 @@
       "runtimeExecutable": "powershell.exe",
       "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", ".claude/serve-static.ps1", "-Port", "8643", "-Dir", "furuya-kensetsu"],
       "port": 8643
+    },
+    {
+      "name": "hinotama-sales",
+      "runtimeExecutable": "powershell.exe",
+      "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", ".claude/serve-static.ps1", "-Port", "8644", "-Dir", "hinotama-sales"],
+      "port": 8644
     }
   ]
 }
