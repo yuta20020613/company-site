@@ -1,0 +1,13 @@
+# まずすべてを対象外にして、サイト関連のファイルだけを記録する
+/*
+
+!/.gitignore
+
+# 古谷建設のサイト
+!/furuya-kensetsu/
+
+# プレビュー用の設定（この2つだけ）
+!/.claude/
+/.claude/*
+!/.claude/launch.json
+!/.claude/serve-static.ps1

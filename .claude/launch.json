@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "onsen-2048",
+      "runtimeExecutable": "powershell.exe",
+      "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", ".claude/serve-static.ps1", "-Port", "8642", "-Dir", "onsen-2048"],
+      "port": 8642
+    },
+    {
+      "name": "furuya-kensetsu",
+      "runtimeExecutable": "powershell.exe",
+      "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", ".claude/serve-static.ps1", "-Port", "8643", "-Dir", "furuya-kensetsu"],
+      "port": 8643
+    }
+  ]
+}

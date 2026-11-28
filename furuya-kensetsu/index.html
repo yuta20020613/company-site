@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>古谷建設株式会社｜空調設備の施工管理・採用情報</title>
+<meta name="description" content="古谷建設株式会社は空調設備の施工管理を行う従業員100名の会社です。事業案内と採用情報をご紹介します。">
+<style>
+  :root {
+    --navy: #0f2a47;
+    --blue: #1668b3;
+    --sky: #e8f3fb;
+    --accent: #f08a24;
+    --text: #1f2a36;
+    --muted: #5b6b7c;
+    --line: #d8e2ec;
+    --header-h: 68px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: var(--header-h); }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", Meiryo, sans-serif;
+    color: var(--text);
+    background: #fff;
+    line-height: 1.8;
+  }
+  a { color: inherit; text-decoration: none; }
+  h1, h2, h3, h4 { line-height: 1.4; }
+  h1, h2, h3, .lead, .nowrap { word-break: auto-phrase; }
+  .nowrap { display: inline-block; }
+  .inner { width: min(1080px, 100% - 40px); margin-inline: auto; }
+
+  /* ヘッダー */
+  header {
+    position: sticky; top: 0; z-index: 10;
+    height: var(--header-h);
+    background: rgba(255,255,255,.96);
+    border-bottom: 1px solid var(--line);
+  }
+  header .inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--navy); font-size: 1.1rem; white-space: nowrap; }
+  .logo svg { width: 34px; height: 34px; }
+  nav ul { display: flex; align-items: center; gap: 24px; list-style: none; font-size: .92rem; font-weight: 600; }
+  nav a:hover { color: var(--blue); }
+  nav .nav-cta { background: var(--accent); color: #fff; padding: 8px 18px; border-radius: 999px; }
+  nav .nav-cta:hover { color: #fff; filter: brightness(1.06); }
+  .menu-btn { display: none; background: none; border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; font: inherit; font-size: .85rem; cursor: pointer; color: var(--navy); }
+
+  /* お知らせ */
+  .news { background: var(--sky); border-bottom: 1px solid var(--line); padding: 14px 0; }
+  .news .inner { display: flex; align-items: flex-start; gap: 28px; }
+  .news h2 { font-size: 1rem; color: var(--navy); white-space: nowrap; line-height: 1.8; }
+  .news ul { list-style: none; flex: 1; font-size: .88rem; }
+  .news li { display: grid; grid-template-columns: 6.5em 6em 1fr; gap: 12px; align-items: baseline; padding: 3px 0; }
+  .news time { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .news .tag { margin: 0; background: #fff; text-align: center; }
+  .news a { text-decoration: underline; text-underline-offset: 3px; }
+  .news a:hover { color: var(--blue); }
+
+  /* ヒーロー */
+  .hero {
+    position: relative; overflow: hidden;
+    background: linear-gradient(135deg, #0f2a47 0%, #14518a 60%, #2b8cc9 100%);
+    color: #fff;
+  }
+  .hero .inner { position: relative; z-index: 1; padding: 100px 0 110px; }
+  .hero p.en { letter-spacing: .25em; font-size: .8rem; opacity: .8; margin-bottom: 14px; }
+  .hero h1 { font-size: clamp(2rem, 5.5vw, 3.4rem); letter-spacing: .04em; margin-bottom: 22px; }
+  .hero .lead { max-width: 560px; opacity: .93; }
+  .hero svg.air { position: absolute; right: -40px; top: 0; width: 62%; height: 100%; opacity: .22; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
+  .btn { display: inline-block; padding: 13px 30px; border-radius: 999px; font-weight: 700; border: 2px solid transparent; }
+  .btn-accent { background: var(--accent); color: #fff; }
+  .btn-ghost { border-color: rgba(255,255,255,.7); color: #fff; }
+  .btn:hover { filter: brightness(1.08); }
+
+  /* 数字 */
+  .stats { background: var(--navy); color: #fff; }
+  .stats ul { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); padding: 26px 0; text-align: center; }
+  .stats strong { display: block; font-size: 2.1rem; line-height: 1.3; }
+  .stats strong small { font-size: 1rem; margin-left: 2px; }
+  .stats span { font-size: .82rem; opacity: .8; }
+
+  /* 共通セクション */
+  section { padding: 90px 0; }
+  .bg-sky { background: var(--sky); }
+  .heading { text-align: center; margin-bottom: 48px; }
+  .heading p { color: var(--blue); font-size: .78rem; font-weight: 700; letter-spacing: .24em; }
+  .heading h2 { font-size: clamp(1.6rem, 4vw, 2.1rem); color: var(--navy); }
+  .intro { text-align: center; max-width: 720px; margin: -22px auto 44px; color: var(--muted); }
+  .grid { display: grid; gap: 24px; }
+  .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 30px 26px; }
+  .card h3 { font-size: 1.12rem; color: var(--navy); margin-bottom: 10px; }
+  .card p, .card li { font-size: .92rem; color: var(--muted); }
+  .card ul { margin-top: 14px; padding-left: 1.2em; }
+  .icon { width: 54px; height: 54px; margin-bottom: 16px; fill: none; stroke: var(--blue); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* 施工管理の流れ */
+  .sub-title { text-align: center; color: var(--navy); margin: 64px 0 26px; font-size: 1.3rem; }
+  .flow { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; counter-reset: step; }
+  .flow li { counter-increment: step; background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--blue); border-radius: 10px; padding: 18px 16px; font-size: .86rem; color: var(--muted); }
+  .flow li::before { content: "STEP " counter(step); display: block; color: var(--blue); font-weight: 700; font-size: .72rem; letter-spacing: .1em; }
+  .flow b { display: block; color: var(--navy); font-size: 1rem; margin: 2px 0 4px; }
+
+  /* 施工実績 */
+  .work { padding: 0; overflow: hidden; }
+  .work svg { display: block; width: 100%; height: auto; background: #dcebf7; }
+  .work div { padding: 20px 22px 24px; }
+  .tag { display: inline-block; background: var(--sky); color: var(--blue); font-size: .74rem; font-weight: 700; padding: 2px 10px; border-radius: 4px; margin-bottom: 8px; }
+  .note { text-align: right; font-size: .76rem; color: var(--muted); margin-top: 14px; }
+
+  /* 会社概要 */
+  .about { display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px; align-items: start; }
+  .about h3 { color: var(--navy); font-size: 1.35rem; margin-bottom: 16px; }
+  .about .sign { text-align: right; margin-top: 18px; font-weight: 700; color: var(--navy); }
+  table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  th, td { text-align: left; vertical-align: top; padding: 13px 10px; border-bottom: 1px solid var(--line); }
+  th { width: 8.5em; color: var(--navy); white-space: nowrap; }
+
+  /* 採用 */
+  .recruit-hero { background: var(--navy); color: #fff; border-radius: 16px; padding: 44px 32px; text-align: center; margin-bottom: 44px; }
+  .recruit-hero h3 { font-size: clamp(1.35rem, 3.5vw, 1.9rem); margin-bottom: 12px; }
+  .recruit-hero p { max-width: 640px; margin-inline: auto; opacity: .9; font-size: .95rem; }
+  .voice .who { font-weight: 700; color: var(--blue); font-size: .85rem; margin-bottom: 6px; }
+  .tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 22px; }
+  .tabs button { font: inherit; font-weight: 700; font-size: .92rem; padding: 9px 24px; border-radius: 999px; border: 2px solid var(--blue); background: #fff; color: var(--blue); cursor: pointer; }
+  .tabs button[aria-selected="true"] { background: var(--blue); color: #fff; }
+  .panel { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px 26px 26px; }
+  .benefits { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .benefits li { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 18px; text-align: center; font-size: .82rem; color: var(--muted); }
+  .benefits b { display: block; color: var(--navy); font-size: .98rem; }
+
+  /* お問い合わせ */
+  form { max-width: 660px; margin-inline: auto; display: grid; gap: 18px; }
+  label { display: grid; gap: 6px; font-weight: 700; font-size: .9rem; color: var(--navy); }
+  input, select, textarea { font: inherit; font-weight: 400; padding: 11px 13px; border: 1px solid var(--line); border-radius: 8px; width: 100%; background: #fff; color: var(--text); }
+  input:focus, select:focus, textarea:focus { outline: 2px solid var(--blue); outline-offset: 1px; }
+  form button { justify-self: center; border: 0; font: inherit; font-weight: 700; cursor: pointer; padding: 14px 56px; }
+  #form-result { text-align: center; color: var(--blue); font-weight: 700; min-height: 1.8em; }
+
+  footer { background: var(--navy); color: #fff; padding: 44px 0 28px; font-size: .86rem; }
+  footer .logo { color: #fff; margin-bottom: 10px; }
+  footer small { display: block; margin-top: 26px; opacity: .65; }
+
+  @media (max-width: 880px) {
+    .menu-btn { display: block; }
+    nav ul { display: none; position: absolute; left: 0; right: 0; top: var(--header-h); flex-direction: column; background: #fff; padding: 20px; border-bottom: 1px solid var(--line); }
+    nav ul.open { display: flex; }
+    .grid-3, .about { grid-template-columns: 1fr; }
+    .flow { grid-template-columns: 1fr; }
+    .stats ul, .benefits { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    section { padding: 64px 0; }
+    .hero .inner { padding: 70px 0 80px; }
+    .hero svg.air { width: 100%; opacity: .12; }
+  }
+  @media (max-width: 520px) {
+    .news .inner { display: block; }
+    .news li { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; padding: 6px 0; }
+    .news .tag { min-width: 6em; }
+    .news li > :last-child { flex-basis: 100%; }
+    th, td { display: block; width: auto; }
+    th { border-bottom: 0; padding-bottom: 0; }
+    .panel { padding: 8px 16px 18px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <a href="#top" class="logo">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="9" fill="#1668b3"/>
+        <path d="M8 14h17a4 4 0 1 0-4-4M8 21h22a4 4 0 1 1-4 4M8 28h10" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+      </svg>
+      古谷建設株式会社
+    </a>
+    <nav>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">メニュー</button>
+      <ul id="menu">
+        <li><a href="#business">事業案内</a></li>
+        <li><a href="#works">施工実績</a></li>
+        <li><a href="#company">会社概要</a></li>
+        <li><a href="#recruit">採用情報</a></li>
+        <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <aside class="news" aria-labelledby="news-title">
+    <div class="inner">
+      <h2 id="news-title">お知らせ</h2>
+      <ul>
+        <li><time datetime="2026-11-20">2026.11.20</time><span class="tag">採用</span><a href="#recruit">新卒・中途採用のエントリーを受け付けています</a></li>
+        <li><time datetime="2026-11-05">2026.11.05</time><span class="tag">お知らせ</span><span>年末年始休業は12月29日から1月4日までです</span></li>
+        <li><time datetime="2026-10-15">2026.10.15</time><span class="tag">実績</span><a href="#works">施工実績をご紹介しています</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <div class="hero">
+    <svg class="air" viewBox="0 0 600 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round">
+        <path d="M20 120C140 60 260 190 400 120s150-20 130 20-70 20-50-10"/>
+        <path d="M60 220c120-60 240 70 380 0s170-10 150 30"/>
+        <path d="M0 320c130-60 250 70 380 10s140-20 120 20-70 20-50-10"/>
+        <path d="M90 420c120-50 220 50 340 0s140-10 160 10"/>
+      </g>
+    </svg>
+    <div class="inner">
+      <p class="en">AIR CONDITIONING CONSTRUCTION MANAGEMENT</p>
+      <h1>快適な空気を、<br>確かな施工管理で。</h1>
+      <p class="lead">古谷建設は、オフィス・工場・病院・学校などの空調設備工事を支える施工管理の会社です。100名の社員が、安全と品質にこだわり、建物の「心地よさ」をつくっています。</p>
+      <div class="buttons">
+        <a href="#recruit" class="btn btn-accent">採用情報を見る</a>
+        <a href="#business" class="btn btn-ghost">事業案内</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats">
+    <ul class="inner">
+      <li><strong>100<small>名</small></strong><span>従業員数</span></li>
+      <li><strong>38<small>年</small></strong><span>創業からの歩み</span></li>
+      <li><strong>200<small>件以上</small></strong><span>年間施工件数</span></li>
+      <li><strong>124<small>日</small></strong><span>年間休日</span></li>
+    </ul>
+  </div>
+
+  <section id="business">
+    <div class="inner">
+      <div class="heading"><p>BUSINESS</p><h2>事業案内</h2></div>
+      <p class="intro">空調設備の施工管理を中心に、<span class="nowrap">計画から保守まで一貫して対応します。</span></p>
+      <div class="grid grid-3">
+        <article class="card">
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="9" width="38" height="17" rx="3"/><path d="M11 20h26M14 32c0 4-3 4-3 8M24 32v9M34 32c0 4 3 4 3 8"/></svg>
+          <h3>空調設備の施工管理</h3>
+          <p>当社の主力事業です。新築・改修工事の工程、品質、安全、原価を管理し、協力会社と連携して現場を完成へ導きます。</p>
+          <ul><li>ビル用マルチエアコン</li><li>セントラル空調（熱源・空調機）</li><li>ダクト・冷媒配管・保温工事</li></ul>
+        </article>
+        <article class="card">
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="3"/><path d="M24 21c-6-10 6-15 7-8 1 5-3 7-5 9M27 26c12 0 10 13 3 11-5-2-5-6-5-10M21 25c-6 10-16 2-10-3 4-3 8-1 10 1"/></svg>
+          <h3>換気・省エネ改修</h3>
+          <p>老朽化した設備の更新や換気量の見直しを提案。光熱費の削減と、働きやすい室内環境の両立を目指します。</p>
+          <ul><li>高効率機器への更新</li><li>全熱交換器の導入</li><li>中央監視・自動制御の改善</li></ul>
+        </article>
+        <article class="card">
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M30 8a10 10 0 0 0-10 13L8 33a4.500 4.500 0 0 0 7 7l12-12a10 10 0 0 0 13-13l-7 7-6-1-1-6z"/></svg>
+          <h3>保守・メンテナンス</h3>
+          <p>引き渡し後も定期点検と修理対応でサポート。故障を未然に防ぎ、設備を長く安心して使えるようにします。</p>
+          <ul><li>定期点検・清掃</li><li>フロン排出抑制法に基づく点検</li><li>緊急時の修理対応</li></ul>
+        </article>
+      </div>
+
+      <h3 class="sub-title">施工管理の流れ</h3>
+      <ol class="flow">
+        <li><b>打ち合わせ</b>お客様の要望と建物の条件を確認します。</li>
+        <li><b>施工計画</b>施工図、工程表、安全計画を作成します。</li>
+        <li><b>施工・管理</b>現場で工程・品質・安全・原価を管理します。</li>
+        <li><b>試運転調整</b>温度や風量を測定し、性能を確かめます。</li>
+        <li><b>引き渡し・保守</b>取扱説明の後、点検で支え続けます。</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="works" class="bg-sky">
+    <div class="inner">
+      <div class="heading"><p>WORKS</p><h2>施工実績</h2></div>
+      <div class="grid grid-3">
+        <article class="card work">
+          <svg viewBox="0 0 320 170" aria-hidden="true"><path fill="#1668b3" d="M100 30h120v140H100z"/><path fill="#5a9bd4" d="M45 75h55v95H45zM220 95h60v75h-60z"/><path stroke="#fff" stroke-width="9" stroke-dasharray="14 10" d="M112 52h98M112 78h98M112 104h98M112 130h98M55 100h38M55 128h38M230 120h42M230 145h42"/></svg>
+          <div><span class="tag">オフィスビル</span><h3>地上10階建てビル 空調新設工事</h3><p>ビル用マルチエアコンと全熱交換器の施工管理を担当しました。</p></div>
+        </article>
+        <article class="card work">
+          <svg viewBox="0 0 320 170" aria-hidden="true"><path fill="#1668b3" d="M35 170V90l55-30v30l55-30v30l55-30v30h60v80z"/><path fill="#5a9bd4" d="M245 30h22v60h-22z"/><path stroke="#fff" stroke-width="16" stroke-dasharray="22 16" d="M55 125h200"/></svg>
+          <div><span class="tag">工場</span><h3>食品工場 熱源設備更新工事</h3><p>稼働を止めない工程を組み、省エネ型の熱源機へ更新しました。</p></div>
+        </article>
+        <article class="card work">
+          <svg viewBox="0 0 320 170" aria-hidden="true"><path fill="#1668b3" d="M60 55h200v115H60z"/><path fill="#fff" d="M148 70h24v16h16v24h-16v16h-24v-16h-16V86h16z"/><path stroke="#fff" stroke-width="14" stroke-dasharray="18 14" d="M75 148h170"/></svg>
+          <div><span class="tag">医療施設</span><h3>総合病院 空調改修工事</h3><p>診療を続けながら、清浄度に配慮した区画ごとの改修を行いました。</p></div>
+        </article>
+      </div>
+      <p class="note">※掲載している実績・数値は架空のサンプルです。</p>
+    </div>
+  </section>
+
+  <section id="company">
+    <div class="inner">
+      <div class="heading"><p>COMPANY</p><h2>会社概要</h2></div>
+      <div class="about">
+        <div>
+          <h3>空気をつくる仕事に、<br>誇りを持って。</h3>
+          <p>空調設備は、完成すると天井や壁の裏に隠れてしまいます。それでも、そこで過ごす人の健康や、ものづくりの品質を毎日支え続ける大切な設備です。</p>
+          <p>私たちは見えないところにこそ手を抜かず、お客様と地域から信頼される会社であり続けます。そして、社員一人ひとりが長く安心して成長できる職場づくりに取り組みます。</p>
+          <p class="sign">代表取締役社長　古谷 一郎</p>
+        </div>
+        <table>
+          <tr><th>会社名</th><td>古谷建設株式会社</td></tr>
+          <tr><th>設立</th><td>1988年4月</td></tr>
+          <tr><th>資本金</th><td>5,000万円</td></tr>
+          <tr><th>代表者</th><td>代表取締役社長　古谷 一郎</td></tr>
+          <tr><th>従業員数</th><td>100名</td></tr>
+          <tr><th>所在地</th><td>〒000-0000　〇〇県〇〇市〇〇町1-2-3</td></tr>
+          <tr><th>事業内容</th><td>空調設備工事の施工管理、換気・省エネ改修、保守メンテナンス</td></tr>
+          <tr><th>許認可</th><td>建設業許可（管工事業）〇〇県知事許可 第00000号</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="recruit" class="bg-sky">
+    <div class="inner">
+      <div class="heading"><p>RECRUIT</p><h2>採用情報</h2></div>
+      <div class="recruit-hero">
+        <h3>未経験から、<span class="nowrap">現場を動かすプロへ。</span></h3>
+        <p>新卒・中途ともに社員を募集しています。入社後は研修と先輩社員の同行指導があり、資格取得も会社が後押しします。</p>
+      </div>
+
+      <h3 class="sub-title" style="margin-top:0">先輩社員の声</h3>
+      <div class="grid grid-3">
+        <article class="card voice"><p class="who">施工管理｜入社3年目</p><p>文系出身で不安でしたが、先輩が図面の読み方から教えてくれました。自分が担当した建物で空調が動いた瞬間は、忘れられません。</p></article>
+        <article class="card voice"><p class="who">施工管理｜入社8年目（中途）</p><p>職人さんと相談しながら工程を組み立てるのが面白いところです。資格を取るたびに任される現場が大きくなりました。</p></article>
+        <article class="card voice"><p class="who">設計・積算｜入社5年目</p><p>現場の声を図面に反映できるのが強みです。残業を減らす取り組みが進み、家族との時間も確保できています。</p></article>
+      </div>
+
+      <h3 class="sub-title">募集要項</h3>
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" aria-selected="true" aria-controls="job-new">新卒採用</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="job-mid">中途採用</button>
+      </div>
+      <div class="panel" id="job-new" role="tabpanel">
+        <table>
+          <tr><th>職種</th><td>空調設備の施工管理、設計・積算</td></tr>
+          <tr><th>応募資格</th><td>大学・短大・高専・専門学校・高校を卒業見込みの方（学部学科不問）</td></tr>
+          <tr><th>初任給</th><td>大卒 月給240,000円／短大・高専・専門卒 月給220,000円／高卒 月給200,000円</td></tr>
+          <tr><th>昇給・賞与</th><td>昇給 年1回、賞与 年2回</td></tr>
+          <tr><th>勤務時間</th><td>8:30〜17:30（休憩60分）</td></tr>
+          <tr><th>休日休暇</th><td>年間124日（土日祝、夏季、年末年始）、有給休暇</td></tr>
+        </table>
+      </div>
+      <div class="panel" id="job-mid" role="tabpanel" hidden>
+        <table>
+          <tr><th>職種</th><td>空調設備の施工管理、保守メンテナンス</td></tr>
+          <tr><th>応募資格</th><td>普通自動車免許（AT限定可）。業界未経験の方も歓迎</td></tr>
+          <tr><th>歓迎資格</th><td>管工事施工管理技士（1級・2級）、冷凍機械責任者、電気工事士</td></tr>
+          <tr><th>給与</th><td>月給250,000円〜450,000円（経験・資格を考慮）</td></tr>
+          <tr><th>勤務時間</th><td>8:30〜17:30（休憩60分）</td></tr>
+          <tr><th>休日休暇</th><td>年間124日（土日祝、夏季、年末年始）、有給休暇</td></tr>
+        </table>
+      </div>
+
+      <h3 class="sub-title">福利厚生・制度</h3>
+      <ul class="benefits">
+        <li><b>資格取得支援</b>受験費用・講習費を会社が負担</li>
+        <li><b>資格手当</b>保有資格に応じて毎月支給</li>
+        <li><b>各種社会保険</b>健康・厚生年金・雇用・労災</li>
+        <li><b>退職金制度</b>勤続3年以上が対象</li>
+        <li><b>住宅手当</b>条件に応じて支給</li>
+        <li><b>家族手当</b>扶養家族がいる社員に支給</li>
+        <li><b>健康診断</b>年1回、全社員が受診</li>
+        <li><b>育児・介護休業</b>復帰後の時短勤務にも対応</li>
+      </ul>
+
+      <h3 class="sub-title">選考の流れ</h3>
+      <ol class="flow">
+        <li><b>エントリー</b>下のフォームからご応募ください。</li>
+        <li><b>会社説明・見学</b>職場や現場の様子をご案内します。</li>
+        <li><b>書類選考</b>履歴書などを確認します。</li>
+        <li><b>面接</b>1〜2回実施します。</li>
+        <li><b>内定</b>入社日はご相談に応じます。</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="inner">
+      <div class="heading"><p>CONTACT</p><h2>お問い合わせ・エントリー</h2></div>
+      <p class="intro">工事のご相談、採用へのご応募はこちらから。<br>（見本サイトのため、入力内容は送信されません）</p>
+      <form id="contact-form">
+        <label>ご用件
+          <select name="type" required>
+            <option value="">選択してください</option>
+            <option>採用エントリー（新卒）</option>
+            <option>採用エントリー（中途）</option>
+            <option>会社見学の申し込み</option>
+            <option>工事・保守のご相談</option>
+          </select>
+        </label>
+        <label>お名前<input type="text" name="name" autocomplete="name" required></label>
+        <label>メールアドレス<input type="email" name="email" autocomplete="email" required></label>
+        <label>お問い合わせ内容<textarea name="message" rows="5" required></textarea></label>
+        <button type="submit" class="btn btn-accent">送信する</button>
+        <p id="form-result" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="inner">
+    <p class="logo">古谷建設株式会社</p>
+    <p>〒000-0000　〇〇県〇〇市〇〇町1-2-3<br>TEL 000-000-0000（平日 8:30〜17:30）</p>
+    <small>このサイトは架空の会社の見本です。実在の企業・団体とは関係ありません。<br>&copy; 2026 古谷建設株式会社（架空）</small>
+  </div>
+</footer>
+
+<script>
+  // スマホ用メニュー
+  const menuBtn = document.querySelector('.menu-btn');
+  const menu = document.getElementById('menu');
+  const setMenu = open => {
+    menu.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+  };
+  menuBtn.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+
+  // ページ内リンク：該当の場所までスクロールする
+  // （ファイルのプレビュー表示など、通常の「#」リンクが効かない環境でも動くようにする）
+  document.addEventListener('click', e => {
+    const link = e.target.closest('a[href^="#"]');
+    if (!link) return;
+    const target = document.querySelector(link.getAttribute('href'));
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView();
+  });
+
+  // 募集要項の切り替え
+  const tabs = document.querySelectorAll('[role="tab"]');
+  tabs.forEach(tab => tab.addEventListener('click', () => {
+    tabs.forEach(t => {
+      const selected = t === tab;
+      t.setAttribute('aria-selected', selected);
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !selected;
+    });
+  }));
+
+  // 見本のため送信はせず、メッセージだけ表示する
+  const form = document.getElementById('contact-form');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    document.getElementById('form-result').textContent = '入力を確認しました（見本サイトのため送信はされません）。';
+    form.reset();
+  });
+</script>
+</body>
+</html>
